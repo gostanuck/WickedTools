@@ -9,7 +9,7 @@ Wicked Tools brings item search, inventory management and equipment editing to *
 3. Download **WickedTools-0.0.1-beta-win-x64.zip** under **Assets**. Copy `Mods/WickedTools.dll` from the archive into the game's `Mods` folder.
 4. Launch the game and press **F10**.
 
-[Full installation guide and troubleshooting](https://github.com/gostanuck/WickedTools/blob/v0.0.1-beta/README.md)
+[Full installation guide and troubleshooting](https://github.com/gostanuck/WickedTools#install-or-update)
 
 ### Source and license
 

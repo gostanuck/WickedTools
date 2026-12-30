@@ -10,7 +10,6 @@
   <strong><a href="https://github.com/gostanuck/WickedTools/releases/download/v0.0.1-beta/WickedTools-0.0.1-beta-win-x64.zip">Download beta v0.0.1 for Windows x64</a></strong>
   &nbsp; · &nbsp; <a href="#install-or-update">Installation</a>
   &nbsp; · &nbsp; <a href="https://github.com/gostanuck/WickedTools/releases/tag/v0.0.1-beta">Release notes</a>
-  &nbsp; · &nbsp; <a href="docs/GUIDE.ru.md">Russian guide</a>
 </p>
 
 ## Inside the mod
@@ -26,7 +25,7 @@ Press <kbd>F10</kbd> at the main menu to explore the catalog. Enter a local sing
 | [![Item catalog with category and rarity filters, item cards and a quantity selector](docs/images/catalog.png)](docs/images/catalog.png) | [![Inventory list showing equipped gear, stack counts and item details](docs/images/inventory.png)](docs/images/inventory.png) |
 | Find items by name or ID, filter by rarity and choose how many to add. | Locate equipped gear, change quantities and merge compatible stacks. |
 
-*These screenshots show the Russian interface in the standalone preview with sample items. Select an image to view it at full size.*
+*These screenshots use sample items from the standalone preview. Select an image to view it at full size.*
 
 ### More tools
 
