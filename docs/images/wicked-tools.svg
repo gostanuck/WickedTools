@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="238" viewBox="0 0 1200 238" role="img" aria-labelledby="title desc">
+  <title id="title">Wicked Tools</title>
+  <desc id="desc">The gold Wicked Tools emblem and wordmark for No Rest for the Wicked.</desc>
+  <defs>
+    <radialGradient id="field" cx=".5" cy=".48" r=".66">
+      <stop stop-color="#29352f"/>
+      <stop offset=".64" stop-color="#1a2420"/>
+      <stop offset="1" stop-color="#111916"/>
+    </radialGradient>
+    <linearGradient id="ink" x2="0" y2="1">
+      <stop stop-color="#fff6da"/>
+      <stop offset="1" stop-color="#dfc496"/>
+    </linearGradient>
+    <g id="compass" fill="none" stroke="#b49b67">
+      <g opacity=".34">
+        <circle r="159"/>
+        <circle r="154"/>
+        <circle r="139" stroke-dasharray="1 6" stroke-width="7"/>
+        <circle r="116"/>
+        <circle r="88"/>
+        <path d="M-166 0H166M0-166V166M-112-112L112 112M-112 112L112-112"/>
+        <path d="M-116-116L0-88 116-116 88 0 116 116 0 88-116 116-88 0Z"/>
+        <path d="M-88 0 0-88 88 0 0 88Z" transform="rotate(22.5)"/>
+        <path d="M-88 0 0-88 88 0 0 88Z" transform="rotate(-22.5)"/>
+      </g>
+      <path d="M0-150 15-16 150 0 15 16 0 150-15 16-150 0-15-16Z" fill="#af955e" fill-opacity=".08" stroke-opacity=".58"/>
+      <path d="M0-31 15 0 0 31-15 0Z" fill="#17221e"/>
+      <path d="M0-13 6 0 0 13-6 0Z" fill="#c0a36c"/>
+      <path d="M159 0H215M215 0l6-6 6 6-6 6Z"/>
+    </g>
+  </defs>
+  <rect width="1200" height="238" rx="8" fill="url(#field)"/>
+  <g opacity=".82">
+    <use href="#compass" transform="translate(42 119)"/>
+    <use href="#compass" transform="translate(1158 119) scale(-1 1)"/>
+  </g>
+  <g fill="none" stroke="#b89b66">
+    <rect x="11" y="11" width="1178" height="216" rx="2" stroke-opacity=".43"/>
+    <path d="M11 44V11H44M1156 11H1189V44M1189 194V227H1156M44 227H11V194" stroke-width="2"/>
+    <path d="M442 35H583L590 28H610L617 35H758M442 203H583L590 210H610L617 203H758" opacity=".55"/>
+    <path d="M600 30l5 5-5 5-5-5ZM600 198l5 5-5 5-5-5Z" fill="#c4a266"/>
+  </g>
+  <!-- The original emblem from src/WickedTools/UI/Logo.svg. -->
+  <g transform="translate(306 75) scale(.39)">
+    <path d="M0 0H75.1037V75.3333C55.1849 75.3333 36.082 67.3965 21.9974 53.2687C7.91268 39.141 0 19.9796 0 0ZM112.655 0H187.759V75.3333C167.84 75.3333 148.738 67.3965 134.653 53.2687C120.568 39.141 112.655 19.9796 112.655 0ZM225.311 0H300.415V75.3333C280.496 75.3333 261.393 67.3965 247.308 53.2687C233.224 39.141 225.311 19.9796 225.311 0ZM75.1037 75.3333C95.0224 75.3333 114.125 83.2702 128.21 97.398C142.295 111.526 150.207 130.687 150.207 150.667C150.207 170.646 142.295 189.808 128.21 203.935C114.125 218.063 95.0224 226 75.1037 226V75.3333ZM187.759 75.3333C207.678 75.3333 226.781 83.2702 240.865 97.398C254.95 111.526 262.863 130.687 262.863 150.667C262.863 170.646 254.95 189.808 240.865 203.935C226.781 218.063 207.678 226 187.759 226V75.3333Z" fill="#B89B66" xmlns="http://www.w3.org/2000/svg" />
+  </g>
+  <path d="M455 73V165" stroke="#b89b66" opacity=".65"/>
+  <text x="487" y="121" font-family="Georgia, 'Times New Roman', serif" font-size="55" letter-spacing="3.4" textLength="410" lengthAdjust="spacingAndGlyphs" fill="url(#ink)">WICKED TOOLS</text>
+  <text x="490" y="158" font-family="Verdana, Arial, sans-serif" font-size="18" letter-spacing="4.1" textLength="405" lengthAdjust="spacingAndGlyphs" fill="#d1b780">NO REST FOR THE WICKED</text>
+</svg>
