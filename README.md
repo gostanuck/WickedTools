@@ -16,16 +16,16 @@
 
 Press <kbd>F10</kbd> at the main menu to explore the catalog. Enter a local single-player world to change items or character stats. The interface follows the game's text language, and you can search across all 12 supported languages.
 
-**Equipment editor** · Inspect a weapon, change its enchantments, swap runes or repair it without leaving the editor.
+**Item Editor** · Inspect a weapon, change its enchantments, swap runes or repair it without leaving the editor.
 
-[![Equipment editor showing a selected halberd, its level, rarity, durability and repair options](docs/images/equipment.png)](docs/images/equipment.png)
+[![Item Editor showing the level, rarity, durability and repair options for Watchman's Halberd](docs/images/item-editor-en.png)](docs/images/item-editor-en.png)
 
-| Item catalog | Inventory |
+| Spawn Item | Inventory |
 | :--- | :--- |
-| [![Item catalog with category and rarity filters, item cards and a quantity selector](docs/images/catalog.png)](docs/images/catalog.png) | [![Inventory list showing equipped gear, stack counts and item details](docs/images/inventory.png)](docs/images/inventory.png) |
+| [![Spawn Item with item categories, rarity filters and an inventory preview](docs/images/spawn-item-en.png)](docs/images/spawn-item-en.png) | [![Inventory list showing equipped gear, stack counts and item details](docs/images/inventory-en.png)](docs/images/inventory-en.png) |
 | Find items by name or ID, filter by rarity and choose how many to add. | Locate equipped gear, change quantities and merge compatible stacks. |
 
-*These screenshots use sample items from the standalone preview. Select an image to view it at full size.*
+*These screenshots show the English interface of beta v0.0.1 in the standalone preview. It uses sample items and placeholder icons. Select an image to view it at full size.*
 
 ### More tools
 
