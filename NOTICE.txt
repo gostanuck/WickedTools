@@ -1,0 +1,18 @@
+Wicked Tools
+Copyright (C) 2026 gostanuck
+SPDX-License-Identifier: GPL-3.0-only
+
+Wicked Tools is free software. You can redistribute it and modify it
+under the terms of the GNU General Public License, version 3 only,
+as published by the Free Software Foundation.
+
+Wicked Tools is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY, including the implied warranties of MERCHANTABILITY
+and FITNESS FOR A PARTICULAR PURPOSE. See LICENSE for the full terms.
+
+Each release includes a source archive and build instructions in README.md.
+https://github.com/gostanuck/WickedTools/releases
+
+The interface uses Phosphor Icons under the MIT License. The icon license
+is in Phosphor.LICENSE.txt in the binary package and in
+src/WickedTools/UI/Phosphor.LICENSE.txt in the source tree.

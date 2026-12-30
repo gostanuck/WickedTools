@@ -23,7 +23,7 @@ The beta label refers to Wicked Tools. Leave Steam on the default public branch.
 1. Close the game. Copy `%USERPROFILE%\AppData\LocalLow\Moon Studios\NoRestForTheWicked\DataStore` to a safe location.
 2. In Steam, right-click **No Rest for the Wicked** and select **Manage → Browse local files**.
 3. Install the runtime and MelonLoader if needed. After installing MelonLoader for the first time, launch the game through Steam, wait for the main menu, then exit. This generates the libraries the mod needs.
-4. Download [WickedTools-0.0.1-beta-win-x64.zip](https://github.com/gostanuck/WickedTools/releases/download/v0.0.1-beta/WickedTools-0.0.1-beta-win-x64.zip) and extract it beside `NoRestForTheWicked.exe`. The resulting file should be `Mods\WickedTools.dll`. When updating, replace the old DLL and keep only one copy.
+4. Download [WickedTools-0.0.1-beta-win-x64.zip](https://github.com/gostanuck/WickedTools/releases/download/v0.0.1-beta/WickedTools-0.0.1-beta-win-x64.zip). Copy `Mods\WickedTools.dll` from the ZIP into the game's `Mods` folder beside `NoRestForTheWicked.exe`. When updating, replace the old DLL and keep only one copy.
 5. Launch the game and press **F10**. Allow the catalog to load the first time.
 
 ## What you can do
@@ -55,6 +55,8 @@ Install the [.NET 6 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
 
 The script verifies the build and writes `src\WickedTools\bin\Release\net6.0\WickedTools.dll`. It leaves your installed copy unchanged.
 
-## Credits
+## License and credits
 
-The interface uses [Phosphor Icons](src/WickedTools/UI/Phosphor.LICENSE.txt).
+Wicked Tools is licensed under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`). See the [distribution notice](NOTICE.txt) for the corresponding source code and warranty disclaimer.
+
+The interface uses Phosphor Icons under the [MIT License](src/WickedTools/UI/Phosphor.LICENSE.txt). The game and MelonLoader are distributed separately under their own terms.
