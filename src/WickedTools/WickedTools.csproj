@@ -1,0 +1,63 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework Condition="'$(WickedTargetFramework)' == ''">net6.0</TargetFramework>
+    <TargetFramework Condition="'$(WickedTargetFramework)' != ''">$(WickedTargetFramework)</TargetFramework>
+    <OutputType>Library</OutputType>
+    <PlatformTarget>x64</PlatformTarget>
+    <AssemblyName>WickedTools</AssemblyName>
+    <Version>0.0.1-beta</Version>
+    <InformationalVersion>beta v0.0.1</InformationalVersion>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <RootNamespace>WickedTools</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <Deterministic>true</Deterministic>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <GameDir Condition="'$(GameDir)' == ''">$(WICKED_GAME_DIR)</GameDir>
+    <Il2CppDir>$(GameDir)/MelonLoader/Il2CppAssemblies</Il2CppDir>
+    <LoaderDir Condition="'$(LoaderDir)' == ''">$(GameDir)/MelonLoader/net6</LoaderDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="UI/Logo.alpha" LogicalName="WickedTools.Logo" />
+    <EmbeddedResource Include="UI/Phosphor.LICENSE.txt" />
+    <Compile Remove="GameIdentity.g.cs;UI/LabCheck.cs" />
+    <Reference Include="MelonLoader">
+      <HintPath>$(LoaderDir)/MelonLoader.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Il2CppInterop.Runtime">
+      <HintPath>$(LoaderDir)/Il2CppInterop.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(LoaderDir)/0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <GameLibrary Include="UnityEngine.CoreModule;UnityEngine.UI;UnityEngine.UIModule;UnityEngine.InputLegacyModule;UnityEngine.TextRenderingModule;Il2Cppcom.rlabrecque.steamworks.net" />
+    <GameLibrary Include="Il2Cppmscorlib;Il2Cpp__forsaken;Il2Cppmoon.quantum.forsaken;Il2CppQuantum.Engine;Il2CppQuantum.Deterministic" />
+    <Reference Include="@(GameLibrary)">
+      <HintPath>$(Il2CppDir)/%(Identity).dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <PropertyGroup Condition="'$(EditorLab)' == 'true'">
+    <DefineConstants>$(DefineConstants);WICKED_EDITOR_LAB</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(HeroLab)' == 'true'">
+    <DefineConstants>$(DefineConstants);WICKED_HERO_LAB</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(HeroLab)' == 'true'">
+    <Compile Include="../../tests/WtLabHero.cs" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(EditorLab)' == 'true'">
+    <Compile Include="../../tests/WtLabEditor.cs" Link="UI/WtLabEditor.cs" />
+    <Compile Include="../../tests/WtLabEquipment.cs" Link="UI/WtLabEquipment.cs" />
+  </ItemGroup>
+  <Target Name="CheckLocalReferences" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="'$(GameDir)' == ''" Text="Set GameDir or WICKED_GAME_DIR to your Steam game directory. Use Build-Mod.ps1." />
+    <Error Condition="!Exists('$(LoaderDir)/MelonLoader.dll')" Text="MelonLoader.dll was not found. Run Inspect-Game.ps1." />
+    <Error Condition="!Exists('$(LoaderDir)/Il2CppInterop.Runtime.dll')" Text="Il2CppInterop.Runtime.dll was not found." />
+    <Error Condition="!Exists('$(Il2CppDir)/%(GameLibrary.Identity).dll')" Text="Missing %(GameLibrary.Identity).dll. Run the game once with MelonLoader." />
+  </Target>
+</Project>

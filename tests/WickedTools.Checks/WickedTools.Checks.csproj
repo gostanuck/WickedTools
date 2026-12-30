@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../src/WickedTools/Core/*.cs" />
+    <Compile Include="../../src/WickedTools/UI/Browser.cs" Link="Browser.cs" />
+    <Compile Include="../../src/WickedTools/GameIntegration/Compatibility.cs" Link="Compatibility.cs" />
+  </ItemGroup>
+</Project>

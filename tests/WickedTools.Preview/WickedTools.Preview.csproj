@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <OutputType>Exe</OutputType>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../src/WickedTools/Core/*.cs;../../src/WickedTools/UI/Browser.cs;../../src/WickedTools/UI/EquipmentMark.cs;../../src/WickedTools/UI/ItemWindow*.cs" />
+    <Compile Include="../../src/WickedTools/UI/HeaderIcons.cs" />
+    <Compile Include="../../src/WickedTools/UI/CoinMark.cs" />
+    <Compile Include="../../src/WickedTools/GameIntegration/MenuInput.cs" />
+    <Compile Include="../../src/WickedTools/GameIntegration/XInputPad.cs" />
+    <Compile Include="../../src/WickedTools/UI/WarningCircle.cs" />
+    <EmbeddedResource Include="../../src/WickedTools/UI/Phosphor.LICENSE.txt" />
+    <Compile Include="../../src/WickedTools/Items/ItemText.cs" />
+    <EmbeddedResource Include="../../src/WickedTools/UI/Logo.alpha" LogicalName="WickedTools.Logo" />
+  </ItemGroup>
+</Project>
