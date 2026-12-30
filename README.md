@@ -25,13 +25,16 @@ Press <kbd>F10</kbd> at the main menu to explore the catalog. Enter a local sing
 | [![Spawn Item with item categories, rarity filters and an inventory preview](docs/images/spawn-item-en.png)](docs/images/spawn-item-en.png) | [![Inventory list showing equipped gear, stack counts and item details](docs/images/inventory-en.png)](docs/images/inventory-en.png) |
 | Find items by name or ID, filter by rarity and choose how many to add. | Locate equipped gear, change quantities and merge compatible stacks. |
 
+**Character Editor** · Adjust your level and XP or redistribute attribute points. Preview how your choices affect maximum health, equip load and weapon damage before applying them.
+
+[![Character Editor preview showing four points allocated, maximum health rising from 120 to 125 and weapon damage rising from 36 to 39](docs/images/character-editor-en.png)](docs/images/character-editor-en.png)
+
+| Game Rules | Construction |
+| :--- | :--- |
+| [![Game Rules showing damage and healing controls alongside current and proposed values](docs/images/game-rules-en.png)](docs/images/game-rules-en.png) | [![Construction showing materials delivered, stored and still needed for the Smithy and Workshop](docs/images/construction-en.png)](docs/images/construction-en.png) |
+| Adjust damage taken and healing, then review the changes before applying them to this session. | Check deliveries, your bag and personal chests against project requirements. Get only the materials still missing. |
+
 *These screenshots show the English interface of beta v0.0.1 in the standalone preview. It uses sample items and placeholder icons. Select an image to view it at full size.*
-
-### More tools
-
-- **Character editor** — Adjust level and experience, preview attribute changes and redistribute points.
-- **Building projects** — Check progress and see which materials are missing.
-- **Game rules** — Review and apply gameplay modifiers for the current session.
 
 ## Install or update
 
