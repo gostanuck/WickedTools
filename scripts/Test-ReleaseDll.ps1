@@ -65,4 +65,4 @@ if ($logo.Length -ne 58800 -or ($logo -notcontains 255) -or ($logo -notcontains 
     -not $binary.GetString($bytes).Contains($binary.GetString($logo))) {
     throw 'WickedTools.Logo is missing, blank, or does not match UI/Logo.alpha.'
 }
-Write-Host "Verified Wicked Tools $label - $($features.Count) feature groups and embedded logo."
+Write-Host "Verified WickedTools $label - $($features.Count) feature groups and embedded logo."

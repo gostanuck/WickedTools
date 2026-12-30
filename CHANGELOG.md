@@ -1,8 +1,8 @@
-# История изменений
+# WickedTools changelog
 
 ## beta v0.0.1
 
-Первый выпуск с публичной нумерацией. Поддерживается общедоступная ветка Steam для Windows x64, Build ID `22928553` (в игре `29466`). Более высокие номера в архиве ниже относятся к внутренним сборкам.
+The [first public release](https://github.com/gostanuck/WickedTools/releases/tag/v0.0.1-beta) targets the Steam public branch on Windows x64, Build ID `22928553` (in-game build `29466`). Higher version numbers below refer to internal builds.
 
 - В «Искре возвышения» кнопка «−» снимает уже применённое возвышение у выбранного бонуса. Освободившиеся шаги можно сразу распределить между другими бонусами той же вещи. Снятие последнего возвышения убирает блокировку набора чар и редкости.
 

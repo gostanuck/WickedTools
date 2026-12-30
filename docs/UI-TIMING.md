@@ -1,6 +1,6 @@
-# Время загрузки и отрисовки Wicked Tools
+# Время загрузки и отрисовки WickedTools
 
-В `MelonLoader/Latest.log` ищите строки `[Wicked Tools]` с событиями `pageRendered` и `module=catalog event=ready`. Для сравнения сборок проверьте SHA-256 рядом с записью о загрузке `WickedTools.dll`. Номер версии может совпадать у нескольких сборок.
+В `MelonLoader/Latest.log` ищите события `pageRendered` и `module=catalog event=ready`. Для сравнения сборок проверьте SHA-256 рядом с записью о загрузке `WickedTools.dll`. Номер версии может совпадать у нескольких сборок.
 
 ## Страницы
 

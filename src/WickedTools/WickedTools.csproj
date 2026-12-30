@@ -5,6 +5,16 @@
     <OutputType>Library</OutputType>
     <PlatformTarget>x64</PlatformTarget>
     <AssemblyName>WickedTools</AssemblyName>
+    <Product>WickedTools</Product>
+    <Title>WickedTools — No Rest for the Wicked Mod &amp; In-Game Toolkit</Title>
+    <Authors>gostanuck</Authors>
+    <Company>gostanuck</Company>
+    <Copyright>Copyright (C) 2026 gostanuck</Copyright>
+    <Description>Open-source mod and in-game toolkit for No Rest for the Wicked (NRFTW). Item spawner, inventory editor, equipment customization, character editor, rune and enchantment editor, and gameplay modifiers.</Description>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/gostanuck/WickedTools</RepositoryUrl>
+    <PackageProjectUrl>$(RepositoryUrl)</PackageProjectUrl>
+    <PackageLicenseExpression>GPL-3.0-only</PackageLicenseExpression>
     <Version>0.0.1-beta</Version>
     <InformationalVersion>beta v0.0.1</InformationalVersion>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>

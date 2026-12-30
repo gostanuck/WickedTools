@@ -349,7 +349,7 @@ internal sealed partial class ItemWindow : IDisposable
     {
         Fill(1,1,1358,TabsTop-2,Surface);
         _ui.Brand(new Rect(24,17,44,33),Rgb(0xb89b66));
-        Label(80,1,236,"WICKED TOOLS",Paper,22,65,serif:true);
+        Label(80,1,236,"WICKEDTOOLS",Paper,22,65,serif:true);
 
         const int buttonSize = 44, buttonGap = 12, closeX = RightEdge-buttonSize;
         const int iconSize = 18, inset = (buttonSize-iconSize)/2, labelGap = 9;

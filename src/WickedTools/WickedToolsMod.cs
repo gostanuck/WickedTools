@@ -5,7 +5,8 @@ using WickedTools.GameIntegration;
 using WickedTools.Inventory;
 using WickedTools.UI;
 
-[assembly: MelonInfo(typeof(WickedTools.WickedToolsMod), "Wicked Tools", WickedTools.WickedToolsMod.ReleaseVersion, "Wicked Tools")]
+[assembly: MelonInfo(typeof(WickedTools.WickedToolsMod), "WickedTools", WickedTools.WickedToolsMod.ReleaseVersion,
+    "gostanuck", "https://github.com/gostanuck/WickedTools")]
 [assembly: MelonGame("Moon Studios", "NoRestForTheWicked")]
 
 namespace WickedTools;

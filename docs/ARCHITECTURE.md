@@ -1,4 +1,14 @@
-# Wicked Tools 1.1.0
+# WickedTools architecture
+
+## Inventory changes
+
+The No Rest for the Wicked inventory editor in WickedTools distinguishes a catalog entry from an item instance. Two weapons can share a definition while having different durability, runes and enchantments. [InventoryReader](../src/WickedTools/Inventory/InventoryReader.cs) reads the player's items. [StackRules](../src/WickedTools/Core/StackRules.cs) checks whether stacks can merge, including the destination's capacity.
+
+At startup, [Compatibility](../src/WickedTools/GameIntegration/Compatibility.cs) checks the Steam branch, build ID and IL2CPP metadata before the mod accesses game data. See [supported versions](../README.md#compatibility) for the public release.
+
+## Архитектура внутренней сборки 1.1.0
+
+Документ относится к архивной сборке. [Текущая версия и установка](../README.md#install-or-update) · [Релизы](https://github.com/gostanuck/WickedTools/releases)
 
 ## Язык
 

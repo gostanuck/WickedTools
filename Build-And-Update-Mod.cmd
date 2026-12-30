@@ -1,13 +1,13 @@
 @echo off
 setlocal DisableDelayedExpansion
-title Wicked Tools - Build and update Mods\WickedTools.dll
+title WickedTools - Build and update Mods\WickedTools.dll
 pushd "%~dp0" || (
     echo Cannot open the WickedTools project folder.
     pause
     exit /b 1
 )
 set "log=Build-And-Update-Mod.log"
-echo Building Wicked Tools and updating the installed DLL. Keep the game closed.
+echo Building WickedTools and updating the installed DLL. Keep the game closed.
 echo Build log: "%CD%\%log%"
 > "%log%" echo Build started %DATE% %TIME%
 if errorlevel 1 (

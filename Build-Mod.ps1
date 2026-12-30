@@ -20,7 +20,7 @@ if ($identity.Count -lt 2 -or $identity[0].Trim() -cne 'Moon Studios' -or $ident
 
 function Assert-WickedUpdateTarget {
     if (Get-Process -Name 'NoRestForTheWicked' -ErrorAction SilentlyContinue) {
-        throw 'Close the game before updating Wicked Tools.'
+        throw 'Close the game before updating WickedTools.'
     }
     $folder = Get-Item -LiteralPath $mods
     if (-not $folder.PSIsContainer -or ($folder.Attributes -band [IO.FileAttributes]::ReparsePoint)) {

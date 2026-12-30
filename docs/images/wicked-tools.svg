@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="238" viewBox="0 0 1200 238" role="img" aria-labelledby="title desc">
-  <title id="title">Wicked Tools</title>
-  <desc id="desc">The gold Wicked Tools emblem and wordmark for No Rest for the Wicked.</desc>
+  <title id="title">WickedTools — No Rest for the Wicked Mod &amp; In-Game Toolkit</title>
+  <desc id="desc">The gold WickedTools emblem and wordmark for No Rest for the Wicked.</desc>
   <defs>
     <radialGradient id="field" cx=".5" cy=".48" r=".66">
       <stop stop-color="#29352f"/>
@@ -45,6 +45,6 @@
     <path d="M0 0H75.1037V75.3333C55.1849 75.3333 36.082 67.3965 21.9974 53.2687C7.91268 39.141 0 19.9796 0 0ZM112.655 0H187.759V75.3333C167.84 75.3333 148.738 67.3965 134.653 53.2687C120.568 39.141 112.655 19.9796 112.655 0ZM225.311 0H300.415V75.3333C280.496 75.3333 261.393 67.3965 247.308 53.2687C233.224 39.141 225.311 19.9796 225.311 0ZM75.1037 75.3333C95.0224 75.3333 114.125 83.2702 128.21 97.398C142.295 111.526 150.207 130.687 150.207 150.667C150.207 170.646 142.295 189.808 128.21 203.935C114.125 218.063 95.0224 226 75.1037 226V75.3333ZM187.759 75.3333C207.678 75.3333 226.781 83.2702 240.865 97.398C254.95 111.526 262.863 130.687 262.863 150.667C262.863 170.646 254.95 189.808 240.865 203.935C226.781 218.063 207.678 226 187.759 226V75.3333Z" fill="#B89B66" xmlns="http://www.w3.org/2000/svg" />
   </g>
   <path d="M455 73V165" stroke="#b89b66" opacity=".65"/>
-  <text x="487" y="121" font-family="Georgia, 'Times New Roman', serif" font-size="55" letter-spacing="3.4" textLength="410" lengthAdjust="spacingAndGlyphs" fill="url(#ink)">WICKED TOOLS</text>
+  <text x="487" y="121" font-family="Georgia, 'Times New Roman', serif" font-size="55" letter-spacing="3.4" textLength="410" lengthAdjust="spacingAndGlyphs" fill="url(#ink)">WICKEDTOOLS</text>
   <text x="490" y="158" font-family="Verdana, Arial, sans-serif" font-size="18" letter-spacing="4.1" textLength="405" lengthAdjust="spacingAndGlyphs" fill="#d1b780">NO REST FOR THE WICKED</text>
 </svg>

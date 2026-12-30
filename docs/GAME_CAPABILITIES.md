@@ -1,4 +1,26 @@
-# Карта возможностей 1.1.0
+# WickedTools gameplay tools
+
+## Using the editors
+
+[Back up your saves](../README.md#install-or-update) and enter a local single-player world. Press **F10** to open the No Rest for the Wicked cheat menu added by WickedTools. You can change this shortcut in **Settings**.
+
+### Add an item or edit an existing one
+
+The No Rest for the Wicked item spawner creates a new item. To keep the runes and enchantments on a weapon you already own, select it in **Spawn Item** and choose **Show in inventory**. If you own several copies, check which one is equipped before opening **Item Editor**.
+
+To add a new item instead, choose its quantity and, where available, its rarity. Review the selection before choosing **Add to inventory**. Some catalog entries are for viewing only.
+
+### Preview a build
+
+Open **Character Editor → Attributes** and allocate points. Compare the current values with the preview before choosing **Apply**. For example, increasing equip load can change your weight class without changing what you wear.
+
+### Check construction materials
+
+Select a builder and project level in **Construction**. The **Missing** column accounts for previous deliveries and materials in your bag and personal chests. **Get missing only** requests the remaining quantities and leaves stored materials in place.
+
+## Карта возможностей внутренней сборки 1.1.0
+
+Документ относится к архивной сборке. [Текущая версия и установка](../README.md#install-or-update) · [Релизы](https://github.com/gostanuck/WickedTools/releases)
 
 Язык текста берётся из `Core.SettingsData.Language.GetValue()`. Версия 29466 содержит 12 вариантов. Названия предметов, описания и эффекты при наличии загружаются из игры. При отсутствии игрового текста может отображаться внутреннее название или ID.
 

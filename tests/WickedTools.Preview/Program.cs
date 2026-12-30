@@ -158,7 +158,7 @@ sealed class Preview : Forms.Form
                 f9Held=true;
                 simulate=!simulate;
                 simulated=PadKey.None;
-                Text=simulate?"Wicked Tools · Pad simulator   |   Arrows · Enter / Esc · Q / E · Z / X · PgUp / PgDn · [ / ]   |   F9 off":Title;
+                Text=simulate?"WickedTools · Pad simulator   |   Arrows · Enter / Esc · Q / E · Z / X · PgUp / PgDn · [ / ]   |   F9 off":Title;
                 PadInput.Injected=simulate?new PadFrame(PadType.Xbox,0):null;
             }
             return true;
@@ -177,7 +177,7 @@ sealed class Preview : Forms.Form
         PadInput.Injected=new PadFrame(PadType.Xbox,simulated);
         return true;
     }
-    const string Title="Wicked Tools · Preview   |   F9 — pad simulator   |   F10 — menu   |   F8 — simulate failure";
+    const string Title="WickedTools · Preview   |   F9 — pad simulator   |   F10 — menu   |   F8 — simulate failure";
     public Preview()
     {
         Text=Title;
